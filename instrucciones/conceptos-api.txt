@@ -15,4 +15,4 @@ los ciudadanos o usuarios envíen reportes en tiempo real. Por ejemplo,
 podría utilizarse para registrar incidentes en la infraestructura 
 pública (como un bache en la calle o una luminaria dañada), enviar 
 alertas de seguridad ciudadana, o tramitar solicitudes y sugerencias
-hacia los líderes comunitarios de forma digital y automatizada.
+4hacia los líderes comunitarios de forma digital y automatizada.
