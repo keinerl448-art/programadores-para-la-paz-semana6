@@ -1,0 +1,7 @@
+Al enviar una petición POST a la ruta http://localhost:3000/registro con el JSON de María, el servidor responde con un estado de éxito 200 OK y devuelve un objeto JSON que confirma la recepción de los datos con la siguiente estructura:
+
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
